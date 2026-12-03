@@ -6,3 +6,9 @@ assets/16m-fender.jpg
 assets/930.jpg
 assets/16m-fender-sq.jpg
 
+
+# client source photos (large originals; web derivatives live in site/assets)
+exotic motors midwest photos/
+# review / tool output
+.gates/
+.playwright-mcp/

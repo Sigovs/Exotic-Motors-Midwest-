@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Home wireframe — Exotic Motors Midwest site</title>
+<style>
+:root{
+  --ink:#1b1c1f;--mid:#6b6f76;--faint:#5f636a;--line:#c9ccd1;--box:#e7e8eb;--box-2:#d9dbdf;--bg:#f6f6f7;--red:#EB0014;
+  --note:#fff4c2;--note-line:#e3cf6d;--confirm:#ffe1e1;--confirm-line:#f0a5a5;
+  --max:1240px;--g:clamp(16px,4vw,48px);
+  --f:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--f)}
+.wrap{max-width:calc(var(--max) + var(--g)*2);margin:0 auto;padding:0 var(--g)}
+h1,h2,h3{margin:0;font-stretch:115%;letter-spacing:-.01em;line-height:1.05}
+p{margin:0}
+.meta{background:var(--ink);color:#fff;font-size:13px;padding:10px 0}
+.meta .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.meta b{font-weight:600}
+
+/* section frame: label rail on the left, content on the right */
+.sec{position:relative;border-top:1px dashed var(--line);padding:56px 0}
+.sec.dark{background:#2a2c30;color:#f3f3f1}
+.sec.dark .box,.sec.dark .tile{background:#3a3d42;border-color:#55595f;color:#c9ccd1}
+.tag{display:inline-flex;gap:8px;align-items:center;margin-bottom:20px;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+.sec.dark .tag{color:#a4a8ae}
+.tag i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;letter-spacing:0}
+.sec.dark .tag i{background:#f3f3f1;color:#1b1c1f}
+
+.box{border:1.5px solid var(--line);background:var(--box);border-radius:2px;display:grid;place-items:center;text-align:center;padding:16px;color:var(--mid);font-size:14px;line-height:1.4}
+.box b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
+.box.img{background:repeating-linear-gradient(135deg,var(--box) 0 14px,var(--box-2) 14px 28px)}
+.box.real{border-color:#5aa36b;border-style:solid}
+.box.todo{border-style:dashed;border-color:var(--confirm-line)}
+.box.gen{border-color:#7b8fd6}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 22px;border-radius:2px;font-weight:600;font-size:15px;white-space:nowrap}
+.btn.red{background:var(--red);color:#fff}
+.btn.line{box-shadow:inset 0 0 0 1.5px currentColor}
+.field{height:52px;border:1.5px solid var(--line);background:#fff;border-radius:2px;padding:6px 10px;font-size:14px;color:var(--mid)}
+
+.note,.confirm{font-size:14px;line-height:1.45;border-left:3px solid var(--note-line);background:var(--note);color:#4a4220;padding:10px 12px;margin-top:20px;max-width:720px}
+.confirm{border-left-color:var(--confirm-line);background:var(--confirm);color:#5a2323}
+.note b,.confirm b{font-weight:700}
+.sec.dark .note{color:#4a4220}.sec.dark .confirm{color:#5a2323}
+
+.lead{color:var(--mid);font-size:17px;max-width:56ch;margin-top:16px}
+.sec.dark .lead{color:#a4a8ae}
+
+/* header */
+.hdr{background:#fff;border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.logo{width:210px;height:40px}
+.nav{display:flex;align-items:center;gap:22px;font-size:14px;color:var(--mid)}
+.nav .cur{color:var(--ink);font-weight:600}
+.pill{height:36px;padding:0 14px;border:1.5px solid var(--line);border-radius:99px;display:inline-flex;align-items:center;font-weight:600;color:var(--ink);font-size:14px;white-space:nowrap}
+
+/* 1 hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:40px;align-items:center}
+.hero-stage{position:relative;min-height:620px;display:grid;align-items:center}
+.hero-stage .bg{position:absolute;inset:0;z-index:0}
+.hero-stage > .wrap{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(36px,4.6vw,64px);max-width:13ch;color:#f3f3f1}
+.hero .lead{color:#d2d5d9}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.acts small{color:#a4a8ae;font-size:14px}
+.form{background:#fff;color:var(--ink);padding:24px;border-radius:2px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.form h3{grid-column:1/-1;font-size:24px;margin-bottom:6px}
+.form .w{grid-column:1/-1}
+.form .btn{grid-column:1/-1;margin-top:4px}
+
+/* 2 */
+.band{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px}
+.band h2{font-size:clamp(28px,3vw,42px)}
+.band .lead + .lead{margin-top:12px;color:var(--ink);font-weight:600}
+
+/* 3 */
+.two-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:end;margin-bottom:28px}
+.two-head h2{font-size:clamp(28px,3vw,42px)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tiles .tile{aspect-ratio:4/3}
+.tiles .tile.lead-tile{grid-row:span 2;aspect-ratio:auto}
+.tile{border:1.5px dashed var(--confirm-line);background:repeating-linear-gradient(135deg,var(--box) 0 14px,var(--box-2) 14px 28px);display:grid;place-items:center;text-align:center;padding:12px;font-size:14px;color:var(--mid);border-radius:2px}
+.tile b{display:block;color:var(--ink)}
+.after{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:24px}
+.after p{font-weight:600}
+.lnk{font-weight:600;border-bottom:1.5px solid currentColor}
+
+/* 4 */
+.easy{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:10px;margin-top:28px}
+.col{border:1.5px solid var(--line);background:#fff;padding:24px;border-radius:2px}
+.col h3{font-size:14px;letter-spacing:.06em;text-transform:uppercase;font-stretch:100%;color:var(--mid);margin-bottom:14px}
+.col ol{margin:0;padding-left:20px;display:grid;gap:8px;font-weight:600}
+.col.ours{background:var(--ink);color:#f3f3f1;border-color:var(--ink)}
+.col.ours h3{color:#a4a8ae}
+.col.ours p{font-size:clamp(18px,1.7vw,24px);line-height:1.45;font-stretch:105%}
+
+/* 6 */
+.fullbleed{height:clamp(420px,62vh,640px);position:relative;display:grid;place-items:center;text-align:center}
+.fullbleed .box{position:absolute;inset:0;border:0}
+.fullbleed .copy{position:relative;z-index:1;max-width:640px;padding:28px;background:rgba(27,28,31,.82);color:#f3f3f1}
+.fullbleed h2{font-size:clamp(26px,3vw,40px)}
+.fullbleed .lead{color:#c9ccd1;margin:12px auto 0}
+.fullbleed .lnk{display:inline-block;margin-top:16px}
+
+/* 7 */
+.makes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:28px}
+.make{border:1.5px solid var(--line);background:#fff;border-radius:2px;overflow:hidden}
+.make .box{aspect-ratio:4/3;border:0;border-bottom:1.5px solid var(--line)}
+.make div:last-child{padding:12px}
+.make b{display:block;font-stretch:110%}
+.make span{font-size:14px;color:var(--mid)}
+
+/* 8 */
+.company{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:48px;align-items:center}
+.company .box{aspect-ratio:3/2}
+.company h2{font-size:clamp(28px,3vw,42px)}
+
+/* 9 */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}
+.reviews .box{height:180px}
+
+/* 10 */
+.closer{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:center}
+.closer h2{font-size:clamp(34px,4vw,56px);max-width:12ch}
+.closer .box{aspect-ratio:16/10}
+
+.ftr{padding:32px 0;border-top:1px dashed var(--line);font-size:14px;color:var(--mid)}
+.ftr .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:#c9ccd1}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:14px;height:10px;border:2px solid;display:inline-block}
+
+@media (max-width:960px){
+  .nav a:not(.pill){display:none}
+  .hero,.band,.two-head,.company,.closer{grid-template-columns:1fr}
+  .hero-stage{min-height:0;padding:40px 0}
+  .tiles{grid-template-columns:1fr 1fr}
+  .tiles .tile.lead-tile{grid-row:auto;aspect-ratio:4/3}
+  .easy{grid-template-columns:1fr}
+  .makes{grid-template-columns:1fr 1fr}
+  .reviews{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .hdr .wrap{height:64px}.logo{width:96px}.nav .pill{display:none}
+  .form{grid-template-columns:1fr}
+  .tiles,.makes{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="meta"><div class="wrap">
+  <span><b>Home — wireframe</b> · Exotic Motors Midwest full site, ticket #49515 · copy from the approved brief</span>
+  <span class="legend">
+    <span><i style="border-color:#5aa36b"></i>client photo we have</span>
+    <span><i style="border-color:#f0a5a5;border-style:dashed"></i>photo still to come from client</span>
+    <span><i style="border-color:#7b8fd6"></i>generated (disclosed)</span>
+    <span><i style="background:#fff4c2;border-color:#e3cf6d"></i>design note</span>
+    <span><i style="background:#ffe1e1;border-color:#f0a5a5"></i>CONFIRM with client</span>
+  </span>
+</div></div>
+
+<!-- 0 · HEADER -->
+<header class="hdr"><div class="wrap">
+  <div class="box logo"><b>EM logo</b></div>
+  <nav class="nav">
+    <a class="cur">Home</a><a>How It Works</a><a>Why Consign</a><a>About</a><a>FAQ &amp; Contact</a>
+    <span class="pill">(816) 608-8579</span>
+    <span class="btn red" style="height:40px">Get my valuation</span>
+  </nav>
+</div></header>
+
+<!-- 1 · HERO -->
+<section class="sec dark" style="padding:0;border-top:0">
+  <div class="hero-stage">
+    <div class="bg box img gen" style="border-width:0"><span style="position:absolute;right:16px;bottom:14px;max-width:420px;text-align:right;color:#c9ccd1"><b style="color:#fff">Hero image</b>a 911 or AMG in the showroom, an exotic behind it · until an interior shot exists: gen-hero-v2 (studio, cars left)</span></div>
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <div class="tag"><i>1</i>Hero</div>
+          <h1>Why let a dealer make $20,000 on your car?</h1>
+          <p class="lead">A dealer buys your car at wholesale and sells it at retail. We take it to auction for you instead, do all of the work, and charge a fee you agree to before we start. The rest is yours.</p>
+          <div class="acts"><span class="btn red">Get my valuation</span><span class="btn line" style="color:#f3f3f1">See how it works</span><small>Prefer to talk? (816) 608-8579</small></div>
+        </div>
+        <div class="form">
+          <h3>Get my valuation</h3>
+          <div class="field">Year</div><div class="field">Make</div>
+          <div class="field w">Model</div>
+          <div class="field">Mileage</div><div class="field">VIN (optional)</div>
+          <div class="field">Name</div><div class="field">Phone</div>
+          <div class="field w">Email</div>
+          <div class="field w" style="border-style:dashed">+ Photos (optional)</div>
+          <span class="btn red">Get my valuation</span>
+        </div>
+      </div>
+      <p class="confirm" style="margin-bottom:28px"><b>CONFIRM</b> the $20,000 is the client's own figure from the Nov 10 call. If he would rather not print a number: "Keep what a dealer would make on your car." <b>Layout</b> = v1 hero: cars left, vertical form card right. Form is longer than v1 (+ name, phone, email, photos): keep it one screen tall at 1440×900 or split it into two steps.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · THE MARKET CHANGED -->
+<section class="sec"><div class="wrap">
+  <div class="tag"><i>2</i>The market changed · text band, no image</div>
+  <div class="band">
+    <h2>You do not need a big dealer anymore</h2>
+    <div>
+      <p class="lead" style="margin-top:0">For years, the only way to reach serious buyers was to sell to a dealer and let them resell your car at a markup. Online auctions ended that. A private owner can now put a car in front of thousands of bidders and get a strong wholesale number at worst, and often full retail.</p>
+      <p class="lead">What owners still need is someone to do it properly.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 3 · WHAT A WINNING LISTING TAKES -->
+<section class="sec"><div class="wrap">
+  <div class="tag"><i>3</i>What a winning listing takes · the proof</div>
+  <div class="two-head">
+    <h2>The cars that bring top money are the ones documented properly</h2>
+    <p class="lead" style="margin:0">Bidders pay more when nothing is left to guess. That takes:</p>
+  </div>
+  <div class="tiles">
+    <div class="tile lead-tile"><span><b>Undercarriage photos taken on a lift</b>photo: car up on the lift, in the building</span></div>
+    <div class="tile"><span><b>Paint meter readings</b>photo: meter on a panel</span></div>
+    <div class="tile"><span><b>Professional photography, and a lot of it</b>photo: studio / turntable shoot</span></div>
+    <div class="tile"><span><b>Tire wear measurements</b>photo: tread gauge in a groove</span></div>
+    <div class="tile"><span><b>A proper driving video</b>video still: on the road</span></div>
+  </div>
+  <div class="tiles" style="grid-template-columns:1fr;margin-top:10px">
+    <div class="box" style="min-height:64px;justify-content:start;text-align:left;display:flex;gap:12px"><b style="margin:0">Someone answering bidder questions all week</b><span>no photo · text row (or a screenshot of a live auction comment thread, with permission)</span></div>
+  </div>
+  <div class="after"><p>Most owners do not have a lift, a paint meter or a spare week. We have all three.</p><span class="lnk">See the full process →</span></div>
+  <p class="note"><b>Design note</b> — the answer to "why not list it myself?". Six tiles, one per item, all shot in the building; the lift and the paint meter lead. None of these photos exist yet: ship with labelled slots, never generated stand-ins for their own equipment.</p>
+</div></section>
+
+<!-- 4 · THE EASY BUTTON -->
+<section class="sec"><div class="wrap">
+  <div class="tag"><i>4</i>The easy button</div>
+  <h2 style="font-size:clamp(28px,3vw,42px)">Let us handle all of it</h2>
+  <div class="easy">
+    <div class="col"><h3>Your part</h3><ol><li>Tell us about your car</li><li>Agree to the plan and the fee</li><li>Drop it off</li><li>Get paid</li></ol></div>
+    <div class="col ours"><h3>Our part</h3><p>Valuation, detailing, service, photography, video, inspection readings, writing the listing, working with the auction platform, answering every bidder, showing the car in person, financing for buyers, title, payment and shipping.</p></div>
+  </div>
+  <p class="note"><b>Design note</b> — two columns of very unequal weight; the imbalance is the message. "Easy button" can be the small section label.</p>
+</div></section>
+
+<!-- 5 · THE FEE -->
+<section class="sec"><div class="wrap">
+  <div class="tag"><i>5</i>The fee</div>
+  <div class="band">
+    <h2>You know what we make before we start</h2>
+    <div>
+      <p class="lead" style="margin-top:0">A dealer's profit on your car is whatever they can keep between what they pay you and what they sell it for. Ours is a fee we agree on with you up front. You see the number, you approve the reserve, and everything above that is yours.</p>
+      <div class="acts"><span class="lnk">Compare your options →</span></div>
+      <p class="confirm"><b>CONFIRM</b> the actual fee. A published number would be the strongest line on the page; reserve a slot for it (large figure, left of the copy) and hide it until confirmed. Links to Why Consign.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 6 · FACILITY BAND -->
+<section class="sec" style="padding:0">
+  <div class="fullbleed">
+    <div class="box img real"><span style="position:absolute;left:16px;top:14px;text-align:left"><b>Full-bleed photo break</b>SF90 Photos / _MG_7752 — the building in sun, EM letters on the barn-wood gable · alt: _MG_8469-2 (five cars at the door)</span></div>
+    <div class="copy">
+      <div class="tag" style="color:#a4a8ae;margin-bottom:12px"><i style="background:#f3f3f1;color:#1b1c1f">6</i>Facility band</div>
+      <h2>A 10,000 sq ft showroom built to present and protect your car</h2>
+      <p class="lead">Your car stays indoors in our Kansas City facility, monitored around the clock with controlled access and climate control. Bidders who want to see it in person can.</p>
+      <span class="lnk">Tour the facility →</span>
+    </div>
+  </div>
+  <div class="wrap"><p class="note" style="margin-bottom:28px"><b>Design note</b> — the first daylight image on a dark site: the real building is the trust signal, so it gets a full screen. Leave a play button slot for the facility walk-through video.</p></div>
+</section>
+
+<!-- 7 · WHO IT IS FOR -->
+<section class="sec"><div class="wrap">
+  <div class="tag"><i>7</i>Who it is for</div>
+  <div class="band">
+    <h2>For owners who are too busy to sell a car and too smart to give it away</h2>
+    <div>
+      <p class="lead" style="margin-top:0">Most of what we sell is what you see in a Leawood or Overland Park driveway: Porsche, Mercedes-AMG, BMW M, G-Wagon and other luxury SUVs. We also handle Ferrari, Lamborghini, McLaren, Aston Martin and Bentley.</p>
+      <p class="lead">Not sure your car is a fit? Send it anyway. If it should do well at auction, we will tell you. If it will not, we will tell you that too.</p>
+    </div>
+  </div>
+  <div class="makes">
+    <div class="make"><div class="box img real"><b>Porsche</b>_MG_8469-2 crop (white 911 Turbo)</div><div><b>Porsche 911 &amp; GT</b><span>opens the valuation form</span></div></div>
+    <div class="make"><div class="box img gen"><b>Mercedes-AMG</b>gen-amg (v1)</div><div><b>Mercedes-AMG</b><span>opens the valuation form</span></div></div>
+    <div class="make"><div class="box img gen"><b>BMW M</b>to generate</div><div><b>BMW M</b><span>opens the valuation form</span></div></div>
+    <div class="make"><div class="box img gen"><b>G-Wagon</b>to generate</div><div><b>G-Wagon &amp; luxury SUV</b><span>opens the valuation form</span></div></div>
+    <div class="make"><div class="box img real"><b>Exotic</b>SF90 / Speciale</div><div><b>Exotic &amp; collector</b><span>opens the valuation form</span></div></div>
+  </div>
+  <p class="note"><b>Design note</b> — reuse the make cards from the v1 sell page. Each opens the valuation form with Make prefilled. No Corvette anywhere.</p>
+</div></section>
+
+<!-- 8 · THE COMPANY -->
+<section class="sec"><div class="wrap">
+  <div class="tag"><i>8</i>The company</div>
+  <div class="company">
+    <div class="box img real"><b>Photo, no caption</b>SF90 Photos / _MG_8626 — the face of the operation at the door, by the SF90</div>
+    <div>
+      <h2>In the exotic car business since 2009</h2>
+      <p class="lead">Exotic Motors is run by collectors with more than 20 years in highline and exotic cars. Every valuation is done in-house by people who buy and sell these cars for a living, and one specialist stays with you from the first call until you are paid.</p>
+      <div class="acts"><span class="lnk">About us →</span></div>
+    </div>
+  </div>
+  <p class="note"><b>Design note</b> — business brand first: no personal names, no name caption, no title under the photo.</p>
+</div></section>
+
+<!-- 9 · REVIEWS -->
+<section class="sec"><div class="wrap">
+  <div class="tag"><i>9</i>Reviews</div>
+  <h2 style="font-size:clamp(28px,3vw,42px)">What owners say</h2>
+  <div class="reviews">
+    <div class="box todo"><b>Google review</b>pulled from the live profile</div>
+    <div class="box todo"><b>Google review</b>pulled from the live profile</div>
+    <div class="box todo"><b>Google review</b>pulled from the live profile</div>
+  </div>
+  <p class="confirm"><b>CONFIRM</b> real Google reviews only (4.4★, 17 reviews on Nov 16). Do not hard-code a star rating; the six reviews on the v1 sell page are not to be reused until checked.</p>
+</div></section>
+
+<!-- 10 · CLOSING CTA -->
+<section class="sec dark"><div class="wrap">
+  <div class="tag"><i>10</i>Closing call to action</div>
+  <div class="closer">
+    <div>
+      <h2>Find out what your car should bring</h2>
+      <p class="lead">Send us the year, make, model and mileage. We will call you with a realistic auction number and what we would charge to get it. If you would rather have a cash offer, we will give you that too. Nothing to sign until you are ready.</p>
+      <div class="acts"><span class="btn red">Get my valuation</span><span class="btn line" style="color:#f3f3f1">Call (816) 608-8579</span></div>
+    </div>
+    <div class="box img real"><b>Photo</b>SF90 detail or _MG_8493-2 (cars at the door, low sun)</div>
+  </div>
+  <p class="note"><b>Design note</b> — the "Talk to a specialist" closer from v1. Success message: "Thanks, we have your car's details. A specialist will call you with next steps."</p>
+</div></section>
+
+<footer class="ftr"><div class="wrap">
+  <span>EM logo · Exotic Motors Midwest, LLC · 1 E 135th Street, Kansas City, MO 64145 · (816) 608-8579</span>
+  <span>Home · How It Works · Why Consign · About · FAQ &amp; Contact</span>
+  <span>© 2026 Exotic Motors Midwest, LLC · Powered by All Auto Network</span>
+</div></footer>
+
+</body>
+</html>

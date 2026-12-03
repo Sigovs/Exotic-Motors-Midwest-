@@ -38,6 +38,32 @@
       ],
       "note": "v2.html desktop hero: the same three cars grouped in the left ~60%, right side left empty for the form card",
       "date": "2026-11-16"
+    },
+    "gen-bmwm.jpg": {
+      "model": "google/nano-banana-2.1/edit",
+      "references": [
+        "assets/gen-911.jpg",
+        "assets/gen-amg.jpg (same studio, light, framing)"
+      ],
+      "date": "2026-12-02",
+      "note": "Home 'Who it is for' make card (full site #49515). Generated artwork, disclosed in footer. Not a dealer car.",
+      "fal_request_id": "01a23915-fcbc-7741-a455-04a5279f0ef6",
+      "output_index": 1,
+      "prompt_key": "emm-gen-bmwm-v1",
+      "approval": "Alex approved fal generation of the BMW M and G-Wagon plates on 2026-12-02 (budget $10)."
+    },
+    "gen-gwagon.jpg": {
+      "model": "google/nano-banana-2.1/edit",
+      "references": [
+        "assets/gen-911.jpg",
+        "assets/gen-amg.jpg (same studio, light, framing)"
+      ],
+      "date": "2026-12-02",
+      "note": "Home 'Who it is for' make card (full site #49515). Generated artwork, disclosed in footer. Not a dealer car.",
+      "fal_request_id": "01a23915-fcc0-7b62-a0e9-a85c3158dd4b",
+      "output_index": 1,
+      "prompt_key": "emm-gen-gwagon-v1",
+      "approval": "Alex approved fal generation of the BMW M and G-Wagon plates on 2026-12-02 (budget $10)."
     }
   },
   "origin": "synthetic",
@@ -48,6 +74,22 @@
     "gen-911.jpg": "Professional automotive studio photograph of a modern Porsche 911 Carrera (992 generation) in Guards Red, three-quarter front view from the left, standing on a dark polished concrete floor that shows a soft mirror reflection of the car. Background: a dark board-formed concrete wall with small tie holes, charcoal and near-black tones. Lighting: one large soft overhead key light from upper left sculpting the body lines, deep falloff into shadow, low-key, moody, high-end editorial car photography, natural colour, crisp detail, 50mm lens, camera at bumper height. The car occupies the central 55% of the frame with generous dark negative space above and around it. No license plate (smooth blank front bumper), no visible lettering, no badges with text, no logos, no watermark, no people.",
     "gen-amg.jpg": "Professional automotive studio photograph of a Mercedes-AMG GT coupe in matte graphite grey metallic, three-quarter front view from the right, standing on a dark polished concrete floor that shows a soft mirror reflection of the car. Background: a dark board-formed concrete wall with small tie holes, charcoal and near-black tones. Lighting: one large soft overhead key light from upper right sculpting the long hood and body lines, cool silver highlights, deep falloff into shadow, low-key, moody, high-end editorial car photography, natural colour, crisp detail, 50mm lens, camera at bumper height. The car occupies the central 55% of the frame with generous dark negative space above and around it. No license plate (smooth blank front bumper), no visible lettering, no badges with text, no logos, no watermark, no people.",
     "gen-hero-trio.jpg": "Composite edit: dealer's F12 TDF studio (image 1), Ferrari removed; tight overlapping group at different angles: orange Mercedes-AMG GT Black Series front three-quarter as hero closest to camera, blue BMW M8 Competition behind-right facing the other way partly hidden, silver Porsche 911 Turbo S rear three-quarter behind-left; top 40% empty wall; plates removed.",
-    "gen-hero-mobile.jpg": "Recompose the hero group as a 3:4 portrait for phones: same three cars, studio and light; tighter overlapping group filling ~92% width in the lower half (cars ~50-82% height, reflections below), top 45% empty wall; no plates/text."
+    "gen-hero-mobile.jpg": "Recompose the hero group as a 3:4 portrait for phones: same three cars, studio and light; tighter overlapping group filling ~92% width in the lower half (cars ~50-82% height, reflections below), top 45% empty wall; no plates/text.",
+    "gen-bmwm.jpg": "Edit with gen-911 + gen-amg as references: same studio/floor/wall/light/lens/framing; BMW M4 Competition (G82) in Frozen Portimao Blue, 3/4 front from the left; one car, no plate, no lettering, no people.",
+    "gen-gwagon.jpg": "Edit with gen-amg + gen-911 as references: same studio/floor/wall/light/lens/framing; Mercedes-AMG G 63 (W465) in matte classic grey magno, 3/4 front from the right; one vehicle, no plate, no lettering, no people."
+  },
+  "served_aliases": {
+    "_note": "Web derivatives served by the Home page (site/). Same synthetic origin as their master; recropped to 3:2 (1264w) and re-encoded only, no further generation.",
+    "site/assets/make-911.jpg|.webp|.avif": "gen-911.jpg",
+    "site/assets/make-amg.jpg|.webp|.avif": "gen-amg.jpg",
+    "site/assets/make-bmwm.jpg|.webp|.avif": {
+      "master": "gen-bmwm.jpg",
+      "approval": "Alex, 2026-12-02, fal, budget $10"
+    },
+    "site/assets/make-gwagon.jpg|.webp|.avif": {
+      "master": "gen-gwagon.jpg",
+      "approval": "Alex, 2026-12-02, fal, budget $10"
+    },
+    "site/assets/make-exotic.jpg|.webp|.avif": "NOT synthetic: a crop of the client's own SF90 shoot (_MG_8479-2), regraded. Listed here only so the five make plates are accounted for in one place."
   }
 }

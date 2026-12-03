@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* motion gate (v1): hidden-until-revealed states exist only when motion is allowed and site.js reports in */
+(function (d) {
+  d.classList.remove('no-js'); d.classList.add('js');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window) || !Element.prototype.animate) return;
+  d.classList.add('js-motion');
+  setTimeout(function () { if (!d.classList.contains('m-ready')) d.classList.remove('js-motion'); }, 1500);
+})(document.documentElement);
+</script>
+<title>Sell Your Luxury or Exotic Car at Auction | Exotic Motors Midwest, Kansas City</title>
+<meta name="description" content="Keep what a dealer would make on your car. We prepare, document and auction it on the top online platforms for a fee agreed up front. Kansas City, MO.">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" type="image/avif" imagesrcset="assets/hero-d-1600.avif 1600w, assets/hero-d.avif 2400w" imagesizes="64vw" media="(min-width:1181px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" href="assets/hero-t.avif" media="(min-width:641px) and (max-width:1180px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" href="assets/hero-m.avif" media="(max-width:640px)" fetchpriority="high">
+<link rel="stylesheet" href="css/lenis.css?v=1">
+<link rel="stylesheet" href="css/site.css?v=4">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Exotic Motors Midwest, home"><img src="assets/logo-light.png" alt="Exotic Motors Midwest" width="1257" height="269"></a>
+    <div class="bar">
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="why-consign.html">Why Consign</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">FAQ &amp; Contact</a>
+      </nav>
+      <a class="pill tel" href="tel:+18166088579">(816) 608-8579</a>
+      <a class="btn btn-red cta" href="#valuation" data-modal aria-haspopup="dialog" aria-controls="omodal">Get my valuation</a>
+      <details class="menu">
+        <summary aria-label="Menu"><i aria-hidden="true"></i><b>Menu</b></summary>
+        <nav class="menu-sheet" aria-label="Main" data-lenis-prevent>
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="why-consign.html">Why Consign</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">FAQ &amp; Contact</a></li>
+            <li class="tel-row"><a href="tel:+18166088579">Call (816) 608-8579</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1 · HERO — reveal: the real building, five cars at its door -->
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap hero-copy">
+      <p class="ctag hero-tag" aria-hidden="true">Confirm: $20,000</p>
+      <h1 id="h1" class="display">Why let a dealer make<br class="br-d"> <span class="confirm nw" title="CONFIRM: the client's own figure from the Nov 10 call. Fallback headline: Keep what a dealer would make on your car.">$20,000</span> on your&nbsp;car?</h1>
+      <p class="lead">A dealer buys your car at wholesale and sells it at retail. We take it to auction for you instead, do all of the work, and charge a fee you agree to before we start. The rest is yours.</p>
+      <div class="hero-acts">
+        <a class="more" href="how-it-works.html">See how it works <span aria-hidden="true">→</span></a>
+        <p>Prefer to talk? <a href="tel:+18166088579">(816) 608-8579</a></p>
+      </div>
+    </div>
+
+    <div class="hero-plate">
+      <picture>
+        <source media="(min-width:1181px)" type="image/avif" srcset="assets/hero-d-1600.avif 1600w, assets/hero-d.avif 2400w" sizes="64vw">
+        <source media="(min-width:1181px)" type="image/webp" srcset="assets/hero-d-1600.webp 1600w, assets/hero-d.webp 2400w" sizes="64vw">
+        <source media="(min-width:1181px)" srcset="assets/hero-d-1600.jpg 1600w, assets/hero-d.jpg 2400w" sizes="64vw">
+        <source media="(min-width:641px)" type="image/avif" srcset="assets/hero-t.avif">
+        <source media="(min-width:641px)" type="image/webp" srcset="assets/hero-t.webp">
+        <source media="(min-width:641px)" srcset="assets/hero-t.jpg">
+        <source type="image/avif" srcset="assets/hero-m.avif">
+        <source type="image/webp" srcset="assets/hero-m.webp">
+        <img src="assets/hero-m.jpg" width="1200" height="1500" fetchpriority="high" alt="Audi R8, Ferrari SF90, McLaren 750S and two Porsche 911 cabriolets outside the Exotic Motors Midwest building in Kansas City.">
+      </picture>
+    </div>
+
+    <div class="offer" id="offer">
+      <div class="wrap">
+        <form class="card vform" data-steps novalidate action="" method="get" aria-labelledby="hf-h">
+          <div class="card-head">
+            <h2 id="hf-h">Tell us about your car</h2>
+            <p class="js-only" data-step-label aria-live="polite">Step 1 of 2 · The car</p>
+          </div>
+          <div class="fields step1">
+            <div class="field"><label for="h-year">Year</label><select id="h-year" name="year" required><option value="" selected disabled hidden></option><option>2027</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option><option>2017</option><option>2016</option><option>2015</option><option>2014</option><option>2013</option><option>2012</option><option>2011</option><option>2010</option><option>2009</option><option>2008</option><option>2007</option><option>2006</option><option>2005</option><option>2004</option><option>2003</option><option>2002</option><option>2001</option><option>2000</option><option>1999</option><option>1998</option><option>1997</option><option>1996</option><option>1995</option><option>1994</option><option>1993</option><option>1992</option><option>1991</option><option>1990</option><option>1989</option><option>1988</option><option>1987</option><option>1986</option><option>1985</option><option>1984</option><option>1983</option><option>1982</option><option>1981</option><option>1980</option><option>1979</option><option>1978</option><option>1977</option><option>1976</option><option>1975</option><option>1974</option><option>1973</option><option>1972</option><option>1971</option><option>1970</option><option>1969</option><option>1968</option><option>1967</option><option>1966</option><option>1965</option><option>1964</option><option>1963</option><option>1962</option><option>1961</option><option>1960</option></select></div>
+            <div class="field"><label for="h-make">Make</label><input id="h-make" name="make" list="makes" autocomplete="off" required></div>
+            <div class="field wide"><label for="h-model">Model</label><input id="h-model" name="model" autocomplete="off" required></div>
+            <div class="field"><label for="h-miles">Mileage</label><input id="h-miles" name="mileage" inputmode="numeric" required></div>
+            <div class="field"><label for="h-vin">VIN <span>(optional)</span></label><input id="h-vin" name="vin" maxlength="17" autocomplete="off" spellcheck="false"></div>
+          </div>
+          <div class="form-acts js-only step1-acts">
+            <button class="btn btn-red" type="button" data-next>Get my valuation</button>
+          </div>
+          <div class="fields step2" data-step2>
+            <div class="field wide"><label for="h-name">Name</label><input id="h-name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="h-phone">Phone</label><input id="h-phone" name="phone" type="tel" autocomplete="tel" required></div>
+            <div class="field"><label for="h-email">Email</label><input id="h-email" name="email" type="email" autocomplete="email" required></div>
+            <label class="upload field wide"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 14v2.5h14V14M10 13V3.5M6 7l4-4 4 4"/></svg><span data-files>Add photos <em>(optional)</em></span><input type="file" name="photos" accept="image/*" multiple></label>
+          </div>
+          <div class="form-acts step2-acts" data-step2>
+            <button class="btn btn-text js-only" type="button" data-back>Back</button>
+            <button class="btn btn-red" type="submit">Get my valuation</button>
+          </div>
+          <div class="done" role="status">
+            <p><strong>Thanks, we have your car's details.</strong> A specialist will call you with next steps.</p>
+            <button class="btn btn-line" type="button" data-reset>Add another car</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · THE MARKET CHANGED — interruption: a cut to black -->
+  <section class="sec market" aria-labelledby="market-h">
+    <div class="wrap">
+      <div>
+        <h2 id="market-h" class="display">You do not need a big dealer anymore</h2>
+        <p class="body">For years, the only way to reach serious buyers was to sell to a dealer and let them resell your car at a markup. Online auctions ended that. A private owner can now put a car in front of thousands of bidders and get a strong wholesale number at worst, and often full retail.</p>
+        <p class="hinge">What owners still need is someone to do it properly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · WHAT A WINNING LISTING TAKES — macro: the instruments, as an inspection sheet -->
+  <section class="sec" id="listing" aria-labelledby="listing-h">
+    <div class="wrap">
+      <div class="sheet-head">
+        <h2 id="listing-h" class="display h2">The cars that bring top money are the ones documented properly</h2>
+        <p class="lead">Bidders pay more when nothing is left to guess. That takes:</p>
+      </div>
+      <ol class="sheet">
+        <li>
+          <h3>Undercarriage photos taken on a lift</h3>
+          <div class="media"><figure class="slot slot-lg"><div><b>Photo: car on the lift</b>client to supply</div></figure></div>
+        </li>
+        <li>
+          <h3>Paint meter readings</h3>
+          <div class="media"><figure class="slot slot-lg"><div><b>Photo: paint meter on a panel</b>client to supply</div></figure></div>
+        </li>
+        <li class="row-wide">
+          <h3>Professional photography, and a lot of it</h3>
+          <div class="media strip">
+            <picture><source type="image/avif" srcset="assets/strip-1.avif"><source type="image/webp" srcset="assets/strip-1.webp"><img src="assets/strip-1.jpg" width="640" height="800" loading="lazy" alt="Rear lights and carbon wing of the Ferrari SF90"></picture>
+            <picture><source type="image/avif" srcset="assets/strip-2.avif"><source type="image/webp" srcset="assets/strip-2.webp"><img src="assets/strip-2.jpg" width="640" height="800" loading="lazy" alt="Side air intake of the Ferrari SF90"></picture>
+            <picture><source type="image/avif" srcset="assets/strip-3.avif"><source type="image/webp" srcset="assets/strip-3.webp"><img src="assets/strip-3.jpg" width="640" height="800" loading="lazy" alt="Nose of the Ferrari SF90 from above"></picture>
+            <picture><source type="image/avif" srcset="assets/strip-4.avif"><source type="image/webp" srcset="assets/strip-4.webp"><img src="assets/strip-4.jpg" width="640" height="800" loading="lazy" alt="Passenger display in the Ferrari SF90 dashboard"></picture>
+            <picture><source type="image/avif" srcset="assets/strip-5.avif"><source type="image/webp" srcset="assets/strip-5.webp"><img src="assets/strip-5.jpg" width="640" height="800" loading="lazy" alt="Ferrari SF90 cockpit seen from above"></picture>
+          </div>
+        </li>
+        <li>
+          <h3>Tire wear measurements</h3>
+          <div class="media"><figure class="slot slot-sm"><div><b>Photo: tread gauge</b>client to supply</div></figure></div>
+        </li>
+        <li>
+          <h3>A proper driving video</h3>
+          <div class="media"><figure class="slot slot-video play"><div><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27.5"/><path d="M23 19.5 37 28l-14 8.5z"/></svg><b>Driving video</b>client to supply</div></figure></div>
+        </li>
+        <li>
+          <h3>Someone answering bidder questions all week</h3>
+        </li>
+      </ol>
+      <div class="sheet-foot">
+        <p>Most owners do not have a lift, a paint meter or a spare week. We have all three.</p>
+        <a class="more" href="how-it-works.html">See the full process <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · THE EASY BUTTON — dolly: the column that stops (peak + signature) -->
+  <section class="sec easy" aria-labelledby="easy-h">
+    <div class="wrap">
+      <div class="easy-head">
+        <p class="label">The easy button</p>
+        <h2 id="easy-h" class="display">Let us handle all of it</h2>
+      </div>
+      <div class="parts">
+        <div class="yours">
+          <h3 id="yours-h">Your part</h3>
+          <ol aria-labelledby="yours-h">
+            <li>Tell us about your&nbsp;car</li>
+            <li>Agree to the plan and the fee</li>
+            <li>Drop it off</li>
+            <li>Get paid</li>
+          </ol>
+        </div>
+        <div class="ours">
+          <h3 id="ours-h">Our part</h3>
+          <ol aria-labelledby="ours-h">
+            <li>Valuation</li>
+            <li>Detailing</li>
+            <li>Service</li>
+            <li>Photography</li>
+            <li>Video</li>
+            <li>Inspection readings</li>
+            <li>Writing the listing</li>
+            <li>Working with the auction platform</li>
+            <li>Answering every bidder</li>
+            <li>Showing the car in person</li>
+            <li>Financing for buyers</li>
+            <li>Title</li>
+            <li>Payment</li>
+            <li>Shipping</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · THE FEE — push-in to one number -->
+  <section class="sec fee-sec" aria-labelledby="fee-h">
+    <div class="wrap fee">
+      <figure class="figure">
+        <b aria-hidden="true">$<span>–</span></b>
+        <figcaption><span class="ctag">Fee: confirm</span><span class="vh">The fee figure is not yet confirmed.</span></figcaption>
+      </figure>
+      <div>
+        <h2 id="fee-h" class="display h2">You know what we make before we start</h2>
+        <p class="body">A dealer's profit on your car is whatever they can keep between what they pay you and what they sell it for. Ours is a fee we agree on with you up front. You see the number, you approve the reserve, and everything above that is yours.</p>
+        <a class="more" href="why-consign.html">Compare your options <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · FACILITY — release → reveal: the building held still, the copy rises over it -->
+  <section class="facility" aria-labelledby="fac-h">
+    <figure class="vbreak">
+      <picture>
+        <source media="(min-width:641px)" type="image/avif" srcset="assets/facility-d-1600.avif 1600w, assets/facility-d.avif 2800w" sizes="100vw">
+        <source media="(min-width:641px)" type="image/webp" srcset="assets/facility-d-1600.webp 1600w, assets/facility-d.webp 2800w" sizes="100vw">
+        <source media="(min-width:641px)" srcset="assets/facility-d-1600.jpg 1600w, assets/facility-d.jpg 2800w" sizes="100vw">
+        <source type="image/avif" srcset="assets/facility-m.avif">
+        <source type="image/webp" srcset="assets/facility-m.webp">
+        <img src="assets/facility-m.jpg" width="1200" height="1501" loading="lazy" alt="A red Ferrari SF90 in profile in front of the barn-wood entrance of the Exotic Motors showroom, with the EM letters above the door.">
+      </picture>
+    </figure>
+    <div class="fac-over">
+      <div class="wrap">
+        <div class="fac-panel">
+          <div>
+            <h2 id="fac-h" class="display h2">A 10,000 sq&nbsp;ft showroom built to present and protect your car</h2>
+            <p class="body">Your car stays indoors in our Kansas City facility, monitored around the clock with controlled access and climate control. Bidders who want to see it in person can.</p>
+            <a class="more" href="about.html">Tour the facility <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="slot play"><div><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27.5"/><path d="M23 19.5 37 28l-14 8.5z"/></svg><b>Facility walk-through video</b>poster: showroom interior · client to supply</div></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · WHO IT IS FOR — orbit: one car per viewpoint, swapped -->
+  <section class="sec" id="makes" aria-labelledby="buy-h">
+    <div class="wrap buy">
+      <h2 id="buy-h" class="display h2">For owners who are too busy to sell a car and too smart to give it away</h2>
+      <div>
+        <p class="body">Most of what we sell is what you see in a Leawood or Overland Park driveway: Porsche, Mercedes-AMG, BMW M, G-Wagon and other luxury SUVs. We also handle Ferrari, Lamborghini, McLaren, Aston Martin and Bentley.</p>
+        <ul class="buy-list">
+          <li><button type="button" data-make="Porsche" data-plate="0" aria-haspopup="dialog" aria-controls="omodal" aria-label="Get my valuation for Porsche 911 and GT"><span class="name">Porsche 911 &amp;&nbsp;GT</span><span class="sub">Carrera, Turbo, GT3, GT4, Cayenne, Macan</span><span class="go" aria-hidden="true"><i>→</i></span></button></li>
+          <li><button type="button" data-make="Mercedes-AMG" data-plate="1" aria-haspopup="dialog" aria-controls="omodal" aria-label="Get my valuation for Mercedes-AMG"><span class="name">Mercedes-AMG</span><span class="sub">C 63, E 63, GT, S-Class AMG</span><span class="go" aria-hidden="true"><i>→</i></span></button></li>
+          <li><button type="button" data-make="BMW M" data-plate="2" aria-haspopup="dialog" aria-controls="omodal" aria-label="Get my valuation for BMW M"><span class="name">BMW M</span><span class="sub">M2, M3, M4, M5, X5 M, X6 M</span><span class="go" aria-hidden="true"><i>→</i></span></button></li>
+          <li><button type="button" data-make="Mercedes-Benz" data-model="G-Class" data-plate="3" aria-haspopup="dialog" aria-controls="omodal" aria-label="Get my valuation for G-Wagon and luxury SUV"><span class="name">G-Wagon &amp; luxury&nbsp;SUV</span><span class="sub">G 550, G 63, Range Rover, Urus</span><span class="go" aria-hidden="true"><i>→</i></span></button></li>
+          <li><button type="button" data-make="Ferrari" data-plate="4" aria-haspopup="dialog" aria-controls="omodal" aria-label="Get my valuation for exotic and collector cars"><span class="name">Exotic &amp; collector</span><span class="sub">Ferrari, Lamborghini, McLaren, Aston Martin, Bentley</span><span class="go" aria-hidden="true"><i>→</i></span></button></li>
+        </ul>
+        <p class="buy-note">Not sure your car is a fit? Send it anyway. If it should do well at auction, we will tell you. If it will not, we will tell you that too.</p>
+      </div>
+      <figure class="plate" aria-hidden="true">
+        <picture class="on"><source type="image/avif" srcset="assets/make-911.avif"><source type="image/webp" srcset="assets/make-911.webp"><img src="assets/make-911.jpg" width="1264" height="843" loading="lazy" alt=""></picture>
+        <picture><source type="image/avif" srcset="assets/make-amg.avif"><source type="image/webp" srcset="assets/make-amg.webp"><img src="assets/make-amg.jpg" width="1264" height="842" loading="lazy" alt=""></picture>
+        <picture><source type="image/avif" srcset="assets/make-bmwm.avif"><source type="image/webp" srcset="assets/make-bmwm.webp"><img src="assets/make-bmwm.jpg" width="1264" height="843" loading="lazy" alt=""></picture>
+        <picture><source type="image/avif" srcset="assets/make-gwagon.avif"><source type="image/webp" srcset="assets/make-gwagon.webp"><img src="assets/make-gwagon.jpg" width="1264" height="843" loading="lazy" alt=""></picture>
+        <picture><source type="image/avif" srcset="assets/make-exotic.avif"><source type="image/webp" srcset="assets/make-exotic.webp"><img src="assets/make-exotic.jpg" width="1264" height="844" loading="lazy" alt=""></picture>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 8 · THE COMPANY + WHAT OWNERS SAY — push-in to a person -->
+  <section class="sec" aria-labelledby="co-h">
+    <div class="wrap company">
+      <figure class="company-fig">
+        <picture>
+          <source media="(min-width:641px)" type="image/avif" srcset="assets/company-w-1400.avif 1400w, assets/company-w.avif 2400w" sizes="(min-width:1480px) 1240px, calc(100vw - 2 * var(--gutter))">
+          <source media="(min-width:641px)" type="image/webp" srcset="assets/company-w-1400.webp 1400w, assets/company-w.webp 2400w" sizes="(min-width:1480px) 1240px, calc(100vw - 2 * var(--gutter))">
+          <source media="(min-width:641px)" srcset="assets/company-w-1400.jpg 1400w, assets/company-w.jpg 2400w" sizes="(min-width:1480px) 1240px, calc(100vw - 2 * var(--gutter))">
+          <source type="image/avif" srcset="assets/company.avif">
+          <source type="image/webp" srcset="assets/company.webp">
+          <img src="assets/company.jpg" width="1100" height="1384" loading="lazy" alt="A member of the Exotic Motors team beside a Ferrari SF90 at the showroom door.">
+        </picture>
+      </figure>
+      <div class="company-text">
+        <h2 id="co-h" class="display h2">In the exotic car business since 2009</h2>
+        <p class="body">Exotic Motors is run by collectors with more than 20 years in highline and exotic cars. Every valuation is done in-house by people who buy and sell these cars for a living, and one specialist stays with you from the first call until you are paid.</p>
+        <a class="more" href="about.html">About us <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="owners">
+        <div class="owners-head">
+          <h3 id="rev-h">What owners say</h3>
+          <span class="ctag">Reviews feed: confirm</span>
+        </div>
+        <!-- Live Google reviews render here (real reviews from the Exotic Motors Midwest profile only).
+             No hard-coded rating. If a static figure is ever shown it carries its date: "4.4 · 17 Google reviews · as of Nov 16".
+             States to design with the feed: loading (skeleton cards), empty, error (link to the profile), populated. -->
+        <div class="slot reviews-slot" data-reviews-feed aria-labelledby="rev-h">
+          <b>Google reviews, pulled live from the profile</b>
+          <p>Real reviews only, with no star rating typed into the page.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · CLOSE — release: the page lands on the form -->
+  <section class="sec" id="valuation" aria-labelledby="close-h">
+    <div class="wrap close">
+      <div class="close-head">
+        <h2 id="close-h" class="display">Find out what your car should bring</h2>
+        <p class="body">Send us the year, make, model and mileage. We will call you with a realistic auction number and what we would charge to get it. If you would rather have a cash offer, we will give you that too. Nothing to sign until you are ready.</p>
+      </div>
+      <form class="card vform" novalidate action="" method="get" aria-labelledby="close-h">
+        <fieldset>
+          <legend>The car</legend>
+          <div class="fields">
+            <div class="field"><label for="c-year">Year</label><select id="c-year" name="year" required><option value="" selected disabled hidden></option><option>2027</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option><option>2017</option><option>2016</option><option>2015</option><option>2014</option><option>2013</option><option>2012</option><option>2011</option><option>2010</option><option>2009</option><option>2008</option><option>2007</option><option>2006</option><option>2005</option><option>2004</option><option>2003</option><option>2002</option><option>2001</option><option>2000</option><option>1999</option><option>1998</option><option>1997</option><option>1996</option><option>1995</option><option>1994</option><option>1993</option><option>1992</option><option>1991</option><option>1990</option><option>1989</option><option>1988</option><option>1987</option><option>1986</option><option>1985</option><option>1984</option><option>1983</option><option>1982</option><option>1981</option><option>1980</option><option>1979</option><option>1978</option><option>1977</option><option>1976</option><option>1975</option><option>1974</option><option>1973</option><option>1972</option><option>1971</option><option>1970</option><option>1969</option><option>1968</option><option>1967</option><option>1966</option><option>1965</option><option>1964</option><option>1963</option><option>1962</option><option>1961</option><option>1960</option></select></div>
+            <div class="field"><label for="c-make">Make</label><input id="c-make" name="make" list="makes" autocomplete="off" required></div>
+            <div class="field half"><label for="c-model">Model</label><input id="c-model" name="model" autocomplete="off" required></div>
+            <div class="field half"><label for="c-miles">Mileage</label><input id="c-miles" name="mileage" inputmode="numeric" required></div>
+            <div class="field half"><label for="c-vin">VIN <span>(optional)</span></label><input id="c-vin" name="vin" maxlength="17" autocomplete="off" spellcheck="false"></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>How we reach you</legend>
+          <div class="fields">
+            <div class="field wide"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required></div>
+            <div class="field half"><label for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel" autocomplete="tel" required></div>
+            <div class="field half"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+            <label class="upload field wide"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 14v2.5h14V14M10 13V3.5M6 7l4-4 4 4"/></svg><span data-files>Add photos <em>(optional)</em></span><input type="file" name="photos" accept="image/*" multiple></label>
+          </div>
+        </fieldset>
+        <div class="form-acts">
+          <button class="btn btn-red" type="submit">Get my valuation</button>
+        </div>
+        <div class="done" role="status">
+          <p><strong>Thanks, we have your car's details.</strong> A specialist will call you with next steps.</p>
+          <button class="btn btn-line" type="button" data-reset>Add another car</button>
+        </div>
+      </form>
+      <p class="close-call">Prefer to talk? <a class="pill call" href="tel:+18166088579">(816) 608-8579</a></p>
+    </div>
+  </section>
+</main>
+
+<datalist id="makes">
+  <option value="Porsche"><option value="Mercedes-AMG"><option value="Mercedes-Benz"><option value="BMW M"><option value="BMW"><option value="Audi"><option value="Ferrari"><option value="Lamborghini"><option value="McLaren"><option value="Aston Martin"><option value="Bentley"><option value="Rolls-Royce"><option value="Land Rover">
+</datalist>
+
+<dialog class="omodal" id="omodal" aria-labelledby="om-h">
+  <form class="card om-card vform" novalidate action="" method="get" data-lenis-prevent>
+    <button class="om-x" type="button" data-mclose aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    <figure class="om-photo" aria-hidden="true"><picture><source type="image/avif" srcset="assets/drawer.avif"><source type="image/webp" srcset="assets/drawer.webp"><img src="assets/drawer.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async"></picture></figure>
+    <div class="om-body" data-lenis-prevent>
+      <div class="card-head">
+        <h2 id="om-h" class="display">Tell us about your car</h2>
+        <p>A specialist reviews it in-house and calls you with a realistic auction number and our fee.</p>
+      </div>
+      <fieldset class="om-group">
+        <legend>The car</legend>
+        <div class="fields">
+          <div class="field"><label for="m-year">Year</label><select id="m-year" name="year" required><option value="" selected disabled hidden></option><option>2027</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option><option>2017</option><option>2016</option><option>2015</option><option>2014</option><option>2013</option><option>2012</option><option>2011</option><option>2010</option><option>2009</option><option>2008</option><option>2007</option><option>2006</option><option>2005</option><option>2004</option><option>2003</option><option>2002</option><option>2001</option><option>2000</option><option>1999</option><option>1998</option><option>1997</option><option>1996</option><option>1995</option><option>1994</option><option>1993</option><option>1992</option><option>1991</option><option>1990</option><option>1989</option><option>1988</option><option>1987</option><option>1986</option><option>1985</option><option>1984</option><option>1983</option><option>1982</option><option>1981</option><option>1980</option><option>1979</option><option>1978</option><option>1977</option><option>1976</option><option>1975</option><option>1974</option><option>1973</option><option>1972</option><option>1971</option><option>1970</option><option>1969</option><option>1968</option><option>1967</option><option>1966</option><option>1965</option><option>1964</option><option>1963</option><option>1962</option><option>1961</option><option>1960</option></select></div>
+          <div class="field"><label for="m-make">Make</label><input id="m-make" name="make" list="makes" autocomplete="off" required></div>
+          <div class="field wide"><label for="m-model">Model</label><input id="m-model" name="model" autocomplete="off" required></div>
+          <div class="field"><label for="m-miles">Mileage</label><input id="m-miles" name="mileage" inputmode="numeric" required></div>
+          <div class="field"><label for="m-vin">VIN <span>(optional)</span></label><input id="m-vin" name="vin" maxlength="17" autocomplete="off" spellcheck="false"></div>
+        </div>
+      </fieldset>
+      <fieldset class="om-group">
+        <legend>How we reach you</legend>
+        <div class="fields">
+          <div class="field wide"><label for="m-name">Name</label><input id="m-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="m-phone">Phone</label><input id="m-phone" name="phone" type="tel" autocomplete="tel" required></div>
+          <div class="field"><label for="m-email">Email</label><input id="m-email" name="email" type="email" autocomplete="email" required></div>
+          <label class="upload field wide"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 14v2.5h14V14M10 13V3.5M6 7l4-4 4 4"/></svg><span data-files>Add photos <em>(optional)</em></span><input type="file" name="photos" accept="image/*" multiple></label>
+        </div>
+      </fieldset>
+      <div class="done" role="status">
+        <p><strong>Thanks, we have your car's details.</strong> A specialist will call you with next steps.</p>
+        <button class="btn btn-line" type="button" data-reset>Add another car</button>
+      </div>
+    </div>
+    <div class="om-foot">
+      <button class="btn btn-red" type="submit">Get my valuation</button>
+      <p>Prefer to talk? <a class="pill" href="tel:+18166088579">(816) 608-8579</a></p>
+    </div>
+  </form>
+</dialog>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="logo" src="assets/logo-light.png" alt="Exotic Motors Midwest" width="1257" height="269" loading="lazy">
+        <address>
+          Exotic Motors Midwest, LLC<br>
+          1 E 135th Street, Kansas City, MO 64145<br>
+          <a class="pill" href="tel:+18166088579">(816) 608-8579</a>
+        </address>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="why-consign.html">Why Consign</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">FAQ &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="legal">
+      <p>© 2026 Exotic Motors Midwest, LLC</p>
+      <p>Studio images of the Porsche, Mercedes-AMG, BMW M and G-Wagon are generated artwork.</p>
+      <p>Powered by All Auto Network</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/vendor/lenis.min.js?v=1" defer></script>
+<script src="js/site.js?v=3" defer></script>
+</body>
+</html>
