@@ -1,4 +1,4 @@
-# Exotic Motors Midwest: handoff (updated 2026-12-02)
+# Exotic Motors Midwest: handoff (updated 2026-12-03)
 
 This file is for picking the work up on another machine. Start a new Claude session in this repo and say: "read HANDOFF.md and continue".
 
@@ -76,6 +76,13 @@ This file is for picking the work up on another machine. Start a new Claude sess
 - Awwwards MCP: Playwright 1.65 has no Chromium build for macOS 13. It runs on system Chrome through shim scripts in `~/Library/Caches/ms-playwright/chromium-1255/` and `chromium_headless_shell-1255/`.
 - 21st: use the `21st` CLI (logged in as sigovs). The 21st MCP has no API key.
 - fal: account "All Auto Network GD2". Model `google/nano-banana-2.1/edit`.
+
+## Picking up on another machine (home)
+- `git pull` this repo (github.com/sigovs/Exotic-Motors-Midwest-). Also clone or pull `github.com/Sigovs/design_dna`. The skills expect it at `~/Desktop/WORK/design_dna`; if it lives elsewhere, say where.
+- Claude's memory is per-machine and does NOT travel. This file is the memory.
+- The client photo originals are not in git. You only need them for new crops; the site runs from `site/assets/`.
+- To preview locally, run `python3 -m http.server 8853` in the repo root and open `/site/`.
+- Open finding: the impeccable hook flags `site/css/site.css` L107/L119. These are the header height and CTA-reveal transitions ported from v1: a deliberate exception, left as is. It also reports 3 "cramped padding" hits in `site/index.html` without naming the elements. These are unchecked.
 
 ## Next steps
 1. Alex reviews Home and gives a score out of 10 (Gate 5).
